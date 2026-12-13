@@ -12,6 +12,8 @@ I work on OT/ICS and telecom architecture for Equinor’s Empire Wind program, w
 
 ## Network inventory validation
 
+[**Network Inventory Validator**](https://github.com/iamsamrz/network-inventory-validator) is a Python command-line tool that checks CSV inventories for duplicate site IDs, missing owners, and malformed rows.
+
 This small Python example catches duplicate site IDs and missing owners before a network inventory is handed over to operations. It runs with the standard library and uses fictional records.
 
 ```python
