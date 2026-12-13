@@ -12,7 +12,7 @@ I work on OT/ICS and telecom architecture for Equinor’s Empire Wind program, w
 
 ## Network inventory validation
 
-[**Network Inventory Validator**](https://github.com/iamsamrz/network-inventory-validator) [![Tests](https://github.com/iamsamrz/network-inventory-validator/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/iamsamrz/network-inventory-validator/actions/workflows/tests.yml)
+[**Network Inventory Validator**](https://github.com/iamsamrz/network-inventory-validator) [![Tests](https://github.com/iamsamrz/network-inventory-validator/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/iamsamrz/network-inventory-validator/actions/workflows/tests.yml) [![Latest release](https://img.shields.io/github/v/release/iamsamrz/network-inventory-validator?label=latest%20release)](https://github.com/iamsamrz/network-inventory-validator/releases/latest)
 
 A Python command-line tool that checks CSV inventories for duplicate site IDs, missing owners, and malformed rows.
 
