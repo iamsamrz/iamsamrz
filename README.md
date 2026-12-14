@@ -16,6 +16,6 @@ I work on OT/ICS and telecom architecture for Equinor’s Empire Wind program, w
 
 A Python command-line tool that checks CSV inventories for duplicate site IDs, missing owners, and malformed rows.
 
-The [handover comparison demo](https://github.com/iamsamrz/network-inventory-validator#compare-handover-inventories) shows what changed between two site inventory exports, including added sites, removed sites, and ownership changes.
+The [handover comparison demo](https://github.com/iamsamrz/network-inventory-validator#compare-handover-inventories) shows what changed between two site inventory exports, including added sites, removed sites, and ownership changes. [Try the live interactive demo](https://www.samzemeer.com/#handover-demo) on my portfolio.
 
 [Portfolio and case studies](https://www.samzemeer.com/)
