@@ -26,4 +26,10 @@ A Python CLI that turns YAML network change plans into Markdown checklists with 
 
 [Try the live Evidence Pack demo](https://www.samzemeer.com/#evidence-pack-demo) with the fictional switch uplink migration plan.
 
+## Network handover redaction
+
+[**Network Handover Redactor**](https://github.com/iamsamrz/network-handover-redactor)
+
+A Python CLI that masks selected inventory fields consistently across CSV snapshots so reviewers can compare changes such as site ownership.
+
 [Portfolio and case studies](https://www.samzemeer.com/)
