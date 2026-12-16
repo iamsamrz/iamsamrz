@@ -20,7 +20,7 @@ The [handover comparison demo](https://github.com/iamsamrz/network-inventory-val
 
 ## Network change evidence
 
-[**Network Change Evidence Pack**](https://github.com/iamsamrz/network-change-evidence-pack)
+[**Network Change Evidence Pack**](https://github.com/iamsamrz/network-change-evidence-pack) [![CLI tests](https://github.com/iamsamrz/network-change-evidence-pack/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/iamsamrz/network-change-evidence-pack/actions/workflows/tests.yml) [![Latest release](https://img.shields.io/github/v/release/iamsamrz/network-change-evidence-pack?label=release)](https://github.com/iamsamrz/network-change-evidence-pack/releases/latest) [![License: MIT](https://img.shields.io/github/license/iamsamrz/network-change-evidence-pack?label=license)](https://github.com/iamsamrz/network-change-evidence-pack/blob/main/LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue)](https://github.com/iamsamrz/network-change-evidence-pack#quick-start) [![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fiamsamrz%2Fnetwork-change-evidence-pack%2Frefs%2Fheads%2Fcoverage-badge%2Fcoverage-badge.json)](https://github.com/iamsamrz/network-change-evidence-pack/actions/workflows/tests.yml)
 
 A Python CLI that turns YAML network change plans into Markdown checklists with before and after checks, evidence to capture, and rollback criteria.
 
