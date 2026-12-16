@@ -28,7 +28,7 @@ A Python CLI that turns YAML network change plans into Markdown checklists with 
 
 ## Network handover redaction
 
-[**Network Handover Redactor**](https://github.com/iamsamrz/network-handover-redactor)
+[**Network Handover Redactor**](https://github.com/iamsamrz/network-handover-redactor) [![Tests](https://github.com/iamsamrz/network-handover-redactor/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/iamsamrz/network-handover-redactor/actions/workflows/tests.yml) [![Latest release](https://img.shields.io/github/v/release/iamsamrz/network-handover-redactor?label=release)](https://github.com/iamsamrz/network-handover-redactor/releases/latest) [![License: MIT](https://img.shields.io/github/license/iamsamrz/network-handover-redactor?label=license)](https://github.com/iamsamrz/network-handover-redactor/blob/main/LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue)](https://github.com/iamsamrz/network-handover-redactor#quick-start) [![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fiamsamrz%2Fnetwork-handover-redactor%2Frefs%2Fheads%2Fcoverage-badge%2Fcoverage-badge.json&style=flat)](https://github.com/iamsamrz/network-handover-redactor/actions/workflows/tests.yml)
 
 A Python CLI that masks selected inventory fields consistently across CSV snapshots so reviewers can compare changes such as site ownership.
 
