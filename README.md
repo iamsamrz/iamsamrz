@@ -24,4 +24,6 @@ The [handover comparison demo](https://github.com/iamsamrz/network-inventory-val
 
 A Python CLI that turns YAML network change plans into Markdown checklists with before and after checks, evidence to capture, and rollback criteria.
 
+[Try the live Evidence Pack demo](https://www.samzemeer.com/#evidence-pack-demo) with the fictional switch uplink migration plan.
+
 [Portfolio and case studies](https://www.samzemeer.com/)
