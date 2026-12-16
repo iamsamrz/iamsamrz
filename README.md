@@ -18,4 +18,10 @@ A Python command-line tool that checks CSV inventories for duplicate site IDs, m
 
 The [handover comparison demo](https://github.com/iamsamrz/network-inventory-validator#compare-handover-inventories) shows what changed between two site inventory exports, including added sites, removed sites, and ownership changes. [Try the live interactive demo](https://www.samzemeer.com/#handover-demo) on my portfolio.
 
+## Network change evidence
+
+[**Network Change Evidence Pack**](https://github.com/iamsamrz/network-change-evidence-pack)
+
+A Python CLI that turns YAML network change plans into Markdown checklists with before and after checks, evidence to capture, and rollback criteria.
+
 [Portfolio and case studies](https://www.samzemeer.com/)
