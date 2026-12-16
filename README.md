@@ -32,4 +32,6 @@ A Python CLI that turns YAML network change plans into Markdown checklists with 
 
 A Python CLI that masks selected inventory fields consistently across CSV snapshots so reviewers can compare changes such as site ownership.
 
+[Try the live Handover Redactor demo](https://www.samzemeer.com/#handover-redactor-demo) with the two fictional inventory snapshots.
+
 [Portfolio and case studies](https://www.samzemeer.com/)
