@@ -34,4 +34,10 @@ A Python CLI that masks selected inventory fields consistently across CSV snapsh
 
 [Try the live Handover Redactor demo](https://www.samzemeer.com/#handover-redactor-demo) with the two fictional inventory snapshots.
 
+## NetBox CSV imports
+
+[**NetBox Import Preflight**](https://github.com/iamsamrz/netbox-import-preflight)
+
+A Python CLI that checks spreadsheet CSVs before a NetBox import and converts files such as Windows-1252 Excel exports into UTF-8, comma-delimited CSVs.
+
 [Portfolio and case studies](https://www.samzemeer.com/)
