@@ -40,4 +40,6 @@ A Python CLI that masks selected inventory fields consistently across CSV snapsh
 
 A Python CLI that checks spreadsheet CSVs before a NetBox import and converts files such as Windows-1252 Excel exports into UTF-8, comma-delimited CSVs.
 
+[Try the live NetBox Import Preflight demo](https://www.samzemeer.com/#netbox-import-preflight-demo) with the fictional Excel CSV.
+
 [Portfolio and case studies](https://www.samzemeer.com/)
