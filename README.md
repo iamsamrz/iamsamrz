@@ -36,7 +36,7 @@ A Python CLI that masks selected inventory fields consistently across CSV snapsh
 
 ## NetBox CSV imports
 
-[**NetBox Import Preflight**](https://github.com/iamsamrz/netbox-import-preflight)
+[**NetBox Import Preflight**](https://github.com/iamsamrz/netbox-import-preflight) [![Tests](https://github.com/iamsamrz/netbox-import-preflight/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/iamsamrz/netbox-import-preflight/actions/workflows/tests.yml) [![Latest release](https://img.shields.io/github/v/release/iamsamrz/netbox-import-preflight?label=release)](https://github.com/iamsamrz/netbox-import-preflight/releases/latest) [![MIT license](https://img.shields.io/github/license/iamsamrz/netbox-import-preflight)](https://github.com/iamsamrz/netbox-import-preflight/blob/main/LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB)](https://github.com/iamsamrz/netbox-import-preflight#quick-start) [![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fiamsamrz%2Fnetbox-import-preflight%2Fcoverage-badge%2Fcoverage-badge.json)](https://github.com/iamsamrz/netbox-import-preflight/actions/workflows/tests.yml)
 
 A Python CLI that checks spreadsheet CSVs before a NetBox import and converts files such as Windows-1252 Excel exports into UTF-8, comma-delimited CSVs.
 
