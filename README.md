@@ -22,6 +22,8 @@ I design and govern operational networks for offshore energy and utilities. I wo
   </picture>
 </a>
 
+**PROCEED** when all checks pass. **HOLD** while Site B’s routing check is pending. **ROLL BACK** when that check fails at the rollback deadline.
+
 [Open the live walkthrough](https://www.samzemeer.com/#restore-closeout-demo) · [Run with Docker](https://github.com/iamsamrz/network-cutover-lab#run-the-lab-with-docker)
 
 Verified reports: [AMD64 ZIP](https://www.samzemeer.com/reports/docker-replay/public-replay-amd64.zip) · [ARM64 ZIP](https://www.samzemeer.com/reports/docker-replay/public-replay-arm64.zip) · [Verification run](https://github.com/iamsamrz/network-cutover-lab/actions/runs/50344405841)
