@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" role="img" aria-labelledby="title">
+  <title id="title">Cyan and violet LEDs pulse along dark network traces</title>
+  <defs>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#101d33"/>
+      <stop offset="1" stop-color="#050a16"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="16" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V16" fill="none" stroke="#253652" stroke-width=".6"/>
+    </pattern>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .signal { offset-rotate: 0deg; animation: travel 8s linear infinite; }
+    .upper { offset-path: path('M18 32H152L170 14H326L351 39H545L572 21H777L792 36H982L1005 14H1182'); }
+    .lower { offset-path: path('M1182 56H1065L1047 74H870L849 56H707L688 74H468L446 52H273L251 74H18'); animation-duration: 10s; }
+    .second { animation-delay: -4s; }
+    .third { animation-delay: -6s; }
+    @keyframes travel { from { offset-distance: 0%; opacity: 0; } 5%, 95% { opacity: 1; } to { offset-distance: 100%; opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .signal { animation: none; opacity: 0; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="1199" height="87" rx="11" fill="url(#panel)" stroke="#2e4563"/>
+  <rect x="12" y="8" width="1176" height="72" rx="5" fill="url(#grid)" opacity=".65"/>
+  <g fill="none" stroke-width="1.6">
+    <path d="M18 32H152L170 14H326L351 39H545L572 21H777L792 36H982L1005 14H1182" stroke="#25bad3" opacity=".65"/>
+    <path d="M1182 56H1065L1047 74H870L849 56H707L688 74H468L446 52H273L251 74H18" stroke="#a77bf7" opacity=".65"/>
+    <path d="M170 14V65M446 52V39M688 74V21M849 56V36M1047 74V14" stroke="#3e577b" stroke-dasharray="2 4"/>
+  </g>
+  <g filter="url(#glow)">
+    <g fill="#67efff"><circle cx="170" cy="14" r="2.8"/><circle cx="351" cy="39" r="2.8"/><circle cx="777" cy="21" r="2.8"/><circle cx="1005" cy="14" r="2.8"/></g>
+    <g fill="#c5a2ff"><circle cx="251" cy="74" r="2.8"/><circle cx="468" cy="74" r="2.8"/><circle cx="849" cy="56" r="2.8"/><circle cx="1047" cy="74" r="2.8"/></g>
+    <circle class="signal upper" r="4" fill="#b9faff"/>
+    <circle class="signal upper second" r="3" fill="#67efff"/>
+    <circle class="signal lower" r="4" fill="#e9d6ff"/>
+    <circle class="signal lower third" r="3" fill="#b78aff"/>
+  </g>
+</svg>

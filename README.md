@@ -1,5 +1,7 @@
 [![Visit my portfolio — offshore wind turbines over a dark navy sea with subtle network lines](assets/offshore-wind-banner.jpg)](https://www.samzemeer.com/)
 
+![Animated cyan and violet network LEDs](assets/cyber-led.svg)
+
 # Samar Zemeer
 
 **Senior Network & Automation Architect · OT/ICS, telecom, and critical infrastructure**
