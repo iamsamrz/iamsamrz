@@ -13,6 +13,19 @@ I design and govern operational networks for offshore energy and utilities. I wo
 
 [Portfolio and case studies](https://www.samzemeer.com/) · [LinkedIn](https://www.linkedin.com/in/samarzemeer/) · [GitHub projects](https://github.com/iamsamrz?tab=projects)
 
+## Two-site cutover replay
+
+<a href="https://www.samzemeer.com/#restore-closeout-demo">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cutover-replay-static.svg">
+    <img width="720" src="assets/cutover-replay.svg" alt="Open the two-site cutover walkthrough. PROCEED, then HOLD, then ROLL BACK.">
+  </picture>
+</a>
+
+[Open the live walkthrough](https://www.samzemeer.com/#restore-closeout-demo) · [Run with Docker](https://github.com/iamsamrz/network-cutover-lab#run-the-lab-with-docker)
+
+Verified reports: [AMD64 ZIP](https://www.samzemeer.com/reports/docker-replay/public-replay-amd64.zip) · [ARM64 ZIP](https://www.samzemeer.com/reports/docker-replay/public-replay-arm64.zip) · [Verification run](https://github.com/iamsamrz/network-cutover-lab/actions/runs/50344405841)
+
 ## Current work
 
 ### [Empire Wind · Equinor](https://www.samzemeer.com/#my-role)
