@@ -99,9 +99,9 @@ I build open tools that trace a fictional two-site change from planning and roll
 
 <!-- recent-public-activity:start -->
 <ul>
+<li>Merged PR · <a href="https://github.com/iamsamrz/iamsamrz/pull/10">Show recent public releases and merged PRs on the profile</a> · Dec 18, 2026</li>
 <li>Merged PR · <a href="https://github.com/iamsamrz/iamsamrz/pull/9">Highlight open-source contributions on the profile</a> · Dec 18, 2026</li>
 <li>Merged PR · <a href="https://github.com/iamsamrz/iamsamrz/pull/8">Refresh the public contribution calendar daily</a> · Dec 18, 2026</li>
-<li>Merged PR · <a href="https://github.com/iamsamrz/iamsamrz/pull/7">Add a collapsible GitHub activity calendar</a> · Dec 18, 2026</li>
 </ul>
 <!-- recent-public-activity:end -->
 
