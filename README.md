@@ -20,14 +20,41 @@ I build open tools that trace a fictional two-site change from planning and roll
 
 ## Selected public tools
 
-| Tool | What it does | Try it |
-| --- | --- | --- |
-| [Network Cutover Lab](https://github.com/iamsamrz/network-cutover-lab) | Replays **PROCEED → HOLD → ROLL BACK** and exports the decision timeline and verification records. The verified AMD64 and ARM64 runs produced 20 matching report files. | [Docker quickstart](https://github.com/iamsamrz/network-cutover-lab#run-the-lab-with-docker) · [Verified runs and reports](https://github.com/iamsamrz/network-cutover-lab/actions/runs/50344405841) |
-| [Network Automation Monitor](https://github.com/iamsamrz/network-automation-monitor) | Checks public endpoints and replay reports. Triage produces Markdown and JSON findings with a next step for each failure. | [Four verified triage scenarios](https://github.com/iamsamrz/network-automation-monitor/actions/runs/50351796149) |
-| [Network Inventory Validator](https://github.com/iamsamrz/network-inventory-validator) | Validates inventory CSVs and flags handover changes outside the approved scope. | [Live handover comparison](https://www.samzemeer.com/#handover-demo) |
-| [Network Change Evidence Pack](https://github.com/iamsamrz/network-change-evidence-pack) | Turns a YAML change plan into a checklist with before and after checks, evidence to capture, and rollback criteria. | [Live Evidence Pack demo](https://www.samzemeer.com/#evidence-pack-demo) |
-| [Network Handover Redactor](https://github.com/iamsamrz/network-handover-redactor) | Masks sensitive inventory fields consistently across snapshots so ownership changes remain visible. | [Live redaction demo](https://www.samzemeer.com/#handover-redactor-demo) |
-| [NetBox Import Preflight](https://github.com/iamsamrz/netbox-import-preflight) | Checks spreadsheet CSVs before import and converts Excel exports to UTF-8. | [Live import demo](https://www.samzemeer.com/#netbox-import-preflight-demo) |
+- **[Network Cutover Lab](https://github.com/iamsamrz/network-cutover-lab)**
+
+  Replays **PROCEED → HOLD → ROLL BACK** and exports the decision timeline and verification records. The verified AMD64 and ARM64 runs produced 20 matching report files.
+
+  [Docker quickstart](https://github.com/iamsamrz/network-cutover-lab#run-the-lab-with-docker) · [Verified runs and reports](https://github.com/iamsamrz/network-cutover-lab/actions/runs/50344405841)
+
+- **[Network Automation Monitor](https://github.com/iamsamrz/network-automation-monitor)**
+
+  Checks public endpoints and replay reports. Triage produces Markdown and JSON findings with a next step for each failure.
+
+  [Four verified triage scenarios](https://github.com/iamsamrz/network-automation-monitor/actions/runs/50351796149)
+
+- **[Network Inventory Validator](https://github.com/iamsamrz/network-inventory-validator)**
+
+  Validates inventory CSVs and flags handover changes outside the approved scope.
+
+  [Live handover comparison](https://www.samzemeer.com/#handover-demo)
+
+- **[Network Change Evidence Pack](https://github.com/iamsamrz/network-change-evidence-pack)**
+
+  Turns a YAML change plan into a checklist with before and after checks, evidence to capture, and rollback criteria.
+
+  [Live Evidence Pack demo](https://www.samzemeer.com/#evidence-pack-demo)
+
+- **[Network Handover Redactor](https://github.com/iamsamrz/network-handover-redactor)**
+
+  Masks sensitive inventory fields consistently across snapshots so ownership changes remain visible.
+
+  [Live redaction demo](https://www.samzemeer.com/#handover-redactor-demo)
+
+- **[NetBox Import Preflight](https://github.com/iamsamrz/netbox-import-preflight)**
+
+  Checks spreadsheet CSVs before import and converts Excel exports to UTF-8.
+
+  [Live import demo](https://www.samzemeer.com/#netbox-import-preflight-demo)
 
 ## Systems I work across
 
