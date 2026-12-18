@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="172" viewBox="0 0 720 172" role="img" aria-labelledby="title">
+  <title id="title">Two-site cutover replay: Proceed, Hold, Roll Back</title>
+  <style>
+    .highlight { opacity: 0; animation: phase 9s ease-in-out infinite; }
+    .hold { animation-delay: -6s; }
+    .rollback { animation-delay: -3s; }
+    @keyframes phase {
+      0%, 33.3%, 100% { opacity: 0; }
+      8%, 25% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) { .highlight { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="718" height="170" rx="20" fill="#101b2d" stroke="#344a68" stroke-width="2"/>
+  <path d="M124 51H596" fill="none" stroke="#297b97" stroke-width="4"/>
+  <path d="M235 51H485" stroke="#70e9ff" stroke-width="5" stroke-dasharray="8 13"/>
+  <g fill="#101b2d" stroke="#70e9ff" stroke-width="3">
+    <rect x="40" y="25" width="156" height="52" rx="12"/>
+    <rect x="524" y="25" width="156" height="52" rx="12"/>
+  </g>
+  <g fill="#eff8ff" text-anchor="middle" font-family="system-ui,sans-serif" font-size="27" font-weight="650">
+    <text x="118" y="60">Site A</text>
+    <text x="602" y="60">Site B</text>
+  </g>
+  <g fill="#acc1da" stroke="#acc1da" stroke-width="2" stroke-linejoin="round">
+    <path d="M231 120h20m-8-6 8 6-8 6" fill="none"/>
+    <path d="M469 120h20m-8-6 8 6-8 6" fill="none"/>
+  </g>
+  <rect x="28" y="95" width="188" height="51" rx="11" fill="#1b3c3b" stroke="#71efd3" stroke-width="1.5"/>
+  <rect class="highlight proceed" x="25" y="92" width="194" height="57" rx="14" fill="none" stroke="#71efd3" stroke-width="5"/>
+  <text x="122" y="129" fill="#71efd3" text-anchor="middle" font-family="system-ui,sans-serif" font-size="25" font-weight="700">PROCEED</text>
+  <rect x="266" y="95" width="188" height="51" rx="11" fill="#443822" stroke="#ffe096" stroke-width="1.5"/>
+  <rect class="highlight hold" x="263" y="92" width="194" height="57" rx="14" fill="none" stroke="#ffe096" stroke-width="5"/>
+  <text x="360" y="129" fill="#ffe096" text-anchor="middle" font-family="system-ui,sans-serif" font-size="25" font-weight="700">HOLD</text>
+  <rect x="504" y="95" width="188" height="51" rx="11" fill="#44293e" stroke="#ffb5d1" stroke-width="1.5"/>
+  <rect class="highlight rollback" x="501" y="92" width="194" height="57" rx="14" fill="none" stroke="#ffb5d1" stroke-width="5"/>
+  <text x="598" y="129" fill="#ffb5d1" text-anchor="middle" font-family="system-ui,sans-serif" font-size="25" font-weight="700">ROLL BACK</text>
+</svg>
