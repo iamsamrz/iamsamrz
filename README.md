@@ -1,6 +1,9 @@
 [![Visit my portfolio — offshore wind turbines over a dark navy sea with subtle network lines](assets/offshore-wind-banner.jpg)](https://www.samzemeer.com/)
 
-![Animated cyan and violet network LEDs](assets/cyber-led.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/cyber-led-static.svg">
+  <img alt="Animated cyan and violet network LEDs" src="assets/cyber-led.svg">
+</picture>
 
 # Samar Zemeer
 
