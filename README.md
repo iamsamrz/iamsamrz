@@ -56,6 +56,12 @@ I build open tools that trace a fictional two-site change from planning and roll
 
   [Live import demo](https://www.samzemeer.com/#netbox-import-preflight-demo)
 
+## Open-source contributions
+
+- **NetBox · Connect by bay** — [Explained how to scope cable connections to the DUT installed in a named bay](https://github.com/netbox-community/netbox/discussions/24020#discussioncomment-20400104). Built a [prototype](https://github.com/iamsamrz/netbox-connect-by-bay-prototype) to exercise empty bays and DUT swaps.
+- **Starlette · HTTP methods** — [Shared a runnable TestClient example](https://github.com/Kludex/starlette/discussions/3817#discussioncomment-20410648) that derives the `Allow` header from the endpoint's handlers without declaring the methods twice.
+- **NetBox · CSV imports** — [Published a tested Excel-to-UTF-8 conversion example](https://github.com/iamsamrz/netbox-import-preflight/releases/tag/v1.1.0) after investigating [an import error report](https://github.com/netbox-community/netbox/discussions/20416). Encoding is one possible cause.
+
 ## Systems I work across
 
 <!-- Technology marks from Devicon. See assets/technology-icons/LICENSE.devicon. -->
