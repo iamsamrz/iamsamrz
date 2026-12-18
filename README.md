@@ -1,4 +1,4 @@
-![Illustration of offshore wind turbines over a dark navy sea with subtle network lines](assets/offshore-wind-banner.jpg)
+[![Visit my portfolio — offshore wind turbines over a dark navy sea with subtle network lines](assets/offshore-wind-banner.jpg)](https://www.samzemeer.com/)
 
 # Samar Zemeer
 
