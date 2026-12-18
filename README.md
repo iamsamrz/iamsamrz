@@ -87,6 +87,6 @@ I build open tools that trace a fictional two-site change from planning and roll
 <details>
 <summary>GitHub activity</summary>
 
-[![Six months of GitHub contributions, June to December 2026](assets/github-contributions.svg)](https://github.com/iamsamrz#contribution-graph)
+![Six months of public GitHub contributions](assets/github-contributions.svg)
 
 </details>
