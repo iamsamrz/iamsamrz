@@ -10,6 +10,10 @@ I work on OT/ICS and telecom architecture for Equinor’s Empire Wind program, w
 - **Automation** — Python validation of design inventories and repeatable engineering checks
 - **Operations** — SCADA/DCS connectivity, observability, and operational handover
 
+## Network cutover restore walkthrough
+
+[**Follow a two-site restore from approval to closeout**](https://github.com/iamsamrz/network-cutover-restore-closeout-gate/tree/main/docs/two-site). The walkthrough shows how I use Python tools to verify an approved baseline, track site health, and decide when a change ticket can close. It includes fictional inputs and sample reports for a successful closeout, a newer snapshot that needs review, and stale optics that keep the ticket open.
+
 ## Network inventory validation
 
 [**Network Inventory Validator**](https://github.com/iamsamrz/network-inventory-validator) [![Tests](https://github.com/iamsamrz/network-inventory-validator/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/iamsamrz/network-inventory-validator/actions/workflows/tests.yml) [![Latest release](https://img.shields.io/github/v/release/iamsamrz/network-inventory-validator?label=latest%20release)](https://github.com/iamsamrz/network-inventory-validator/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/iamsamrz/network-inventory-validator/blob/main/LICENSE) [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)](https://github.com/iamsamrz/network-inventory-validator#quick-start) [![Branch coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fiamsamrz%2Fnetwork-inventory-validator%2Fcoverage-badge%2Fcoverage-badge.json&cacheSeconds=300)](https://github.com/iamsamrz/network-inventory-validator/actions/workflows/tests.yml?query=branch%3Amain)
