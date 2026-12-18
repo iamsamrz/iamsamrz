@@ -1,3 +1,5 @@
+![Illustration of offshore wind turbines over a dark navy sea with subtle network lines](assets/offshore-wind-banner.jpg)
+
 # Samar Zemeer
 
 **Senior Network & Automation Architect · OT/ICS, telecom, and critical infrastructure**
