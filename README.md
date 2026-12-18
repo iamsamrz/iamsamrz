@@ -83,3 +83,10 @@ I build open tools that trace a fictional two-site change from planning and roll
 [**NetBox Import Preflight**](https://github.com/iamsamrz/netbox-import-preflight) [![Tests](https://github.com/iamsamrz/netbox-import-preflight/actions/workflows/tests.yml/badge.svg?branch=main&event=push)](https://github.com/iamsamrz/netbox-import-preflight/actions/workflows/tests.yml) [![Latest release](https://img.shields.io/github/v/release/iamsamrz/netbox-import-preflight?label=release)](https://github.com/iamsamrz/netbox-import-preflight/releases/latest) [![MIT license](https://img.shields.io/github/license/iamsamrz/netbox-import-preflight)](https://github.com/iamsamrz/netbox-import-preflight/blob/main/LICENSE) [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB)](https://github.com/iamsamrz/netbox-import-preflight#quick-start) [![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fiamsamrz%2Fnetbox-import-preflight%2Fcoverage-badge%2Fcoverage-badge.json)](https://github.com/iamsamrz/netbox-import-preflight/actions/workflows/tests.yml)
 
 </details>
+
+<details>
+<summary>GitHub activity</summary>
+
+[![Six months of GitHub contributions, June to December 2026](assets/github-contributions.svg)](https://github.com/iamsamrz#contribution-graph)
+
+</details>
