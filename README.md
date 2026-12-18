@@ -60,10 +60,10 @@ I build open tools that trace a fictional two-site change from planning and roll
 
 <!-- Technology marks from Devicon. See assets/technology-icons/LICENSE.devicon. -->
 <p>
-<img src="assets/technology-icons/python.svg" width="32" height="32" alt="Python">
-<img src="assets/technology-icons/docker.svg" width="32" height="32" alt="Docker">
-<img src="assets/technology-icons/githubactions.svg" width="32" height="32" alt="GitHub Actions">
-<img src="assets/technology-icons/netbox.svg" width="32" height="32" alt="NetBox">
+<a href="https://docs.python.org/3/"><img src="assets/technology-icons/python.svg" width="32" height="32" alt="Python"></a>
+<a href="https://docs.docker.com/"><img src="assets/technology-icons/docker.svg" width="32" height="32" alt="Docker"></a>
+<a href="https://docs.github.com/en/actions"><img src="assets/technology-icons/githubactions.svg" width="32" height="32" alt="GitHub Actions"></a>
+<a href="https://netboxlabs.com/docs/netbox/"><img src="assets/technology-icons/netbox.svg" width="32" height="32" alt="NetBox"></a>
 </p>
 
 - **Industrial networking** — SCADA/DCS connectivity, resilient networks, segmentation, and IT/OT integration.
