@@ -11,7 +11,7 @@
 
 I design and govern operational networks for offshore energy and utilities. I work across industrial network segmentation, telecom transport, SCADA/DCS connectivity, and IT/OT integration. My public work focuses on making network changes easier to validate, rehearse, and audit.
 
-[Portfolio and case studies](https://www.samzemeer.com/) · [LinkedIn](https://www.linkedin.com/in/samarzemeer/) · [GitHub projects](https://github.com/iamsamrz?tab=projects)
+[Portfolio and case studies](https://www.samzemeer.com/) · [LinkedIn](https://www.linkedin.com/in/samarzemeer/) · [GitHub projects](https://github.com/iamsamrz?tab=projects) · [ORCID](https://orcid.org/0009-0008-0930-8657)
 
 ## Two-site cutover replay
 
