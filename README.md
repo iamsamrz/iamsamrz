@@ -50,6 +50,8 @@ See what your AI did, why it was flagged, and what to check next.
 
 [Run the WhyFlagged demo](https://www.samzemeer.com/agent-network-watch/#live-demo) · [Try the live WhyFlagged walkthrough](https://www.samzemeer.com/agent-network-watch/#walkthrough) · [Source on GitHub](https://github.com/iamsamrz/ai-agent-network-watch)
 
+[Website approved](https://www.samzemeer.com/agent-network-watch/?scenario=approved#live-demo) · [Website unapproved](https://www.samzemeer.com/agent-network-watch/?scenario=unapproved#live-demo)
+
 - **[Network Cutover Lab](https://github.com/iamsamrz/network-cutover-lab)**
 
   Replays **PROCEED → HOLD → ROLL BACK** and exports the decision timeline and verification records. The verified AMD64 and ARM64 runs produced 20 matching report files.
