@@ -48,7 +48,7 @@ I build open tools that trace a fictional two-site change from planning and roll
 
 See what your AI did, why it was flagged, and what to check next.
 
-[Try the live WhyFlagged walkthrough](https://www.samzemeer.com/agent-network-watch/#walkthrough) · [Source on GitHub](https://github.com/iamsamrz/ai-agent-network-watch)
+[Run the WhyFlagged demo](https://www.samzemeer.com/agent-network-watch/#live-demo) · [Try the live WhyFlagged walkthrough](https://www.samzemeer.com/agent-network-watch/#walkthrough) · [Source on GitHub](https://github.com/iamsamrz/ai-agent-network-watch)
 
 - **[Network Cutover Lab](https://github.com/iamsamrz/network-cutover-lab)**
 
