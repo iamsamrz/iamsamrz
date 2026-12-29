@@ -131,9 +131,9 @@ See what your AI did, why it was flagged, and what to check next.
 
 <!-- recent-public-activity:start -->
 <ul>
-<li>Merged PR · <a href="https://github.com/iamsamrz/ai-agent-network-watch/pull/35">Add a signed-in WhyFlagged Incident Monitor</a> · Dec 28, 2026</li>
-<li>Merged PR · <a href="https://github.com/iamsamrz/ai-agent-network-watch/pull/34">Improve WhyFlagged security monitoring dashboard</a> · Dec 28, 2026</li>
-<li>Merged PR · <a href="https://github.com/iamsamrz/ai-agent-network-watch/pull/33">Refresh WhyFlagged incidents from GitHub and collector alerts</a> · Dec 28, 2026</li>
+<li>Merged PR · <a href="https://github.com/iamsamrz/ai-agent-network-watch/pull/68">Open the exact private incident from a reminder</a> · Dec 29, 2026</li>
+<li>Merged PR · <a href="https://github.com/iamsamrz/ai-agent-network-watch/pull/67">Document verified reminder delivery history</a> · Dec 29, 2026</li>
+<li>Merged PR · <a href="https://github.com/iamsamrz/ai-agent-network-watch/pull/66">Show reminder delivery history in the private monitor</a> · Dec 29, 2026</li>
 </ul>
 <!-- recent-public-activity:end -->
 
